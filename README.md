@@ -1,6 +1,5 @@
-# Data Analytics Portfolio
+# SQL Projects
 
-Welcome to my Data Analytics Portfolio!
 
 This repository showcases my SQL projects, focusing on data exploration, analysis, and extracting meaningful insights.
 
